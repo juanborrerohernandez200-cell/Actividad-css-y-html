@@ -1,0 +1,22 @@
+<html>
+<head>
+<style>
+.item { background: #4d8dff; color: white; padding: 20px;
+  text-align: center; }
+.columnas {display: grid;
+grid-template-columns: 1fr;
+gap: 10px;}
+@media (min-width: 500px) {
+  .columnas {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+</style>
+</head>
+<body>
+  <div class="columnas">
+    <div class="item">A</div>
+    <div class="item">B</div>
+  </div>
+</body>
+</html>
